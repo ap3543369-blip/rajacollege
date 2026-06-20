@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="top-bar">
+      <div class="container d-flex justify-content-between align-items-center">
+        <!-- LEFT SIDE -->
+        <div class="top-left">
+          <a href="mailto:info@example.com">
+            <i class="fa-solid fa-envelope"></i>info@example.com
+          </a>
+          <span class="divider">|</span>
+          <a href="tel:1800123456">
+            <i class="fa-solid fa-phone"></i>1800-123-456
+          </a>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="top-right">
+          <a href="#"><i class="fa-solid fa-sitemap"></i>Sitemap</a>
+          <span class="divider">|</span>
+          <a href="#"
+            ><i class="fa-solid fa-universal-access"></i>Accessibility</a
+          >
+          <span class="divider">|</span>
+          <a href="login.html"
+            ><i class="fa-solid fa-right-to-bracket"></i>Login</a
+          >
+          <span class="divider">|</span>
+          <a href="contact.html"
+            ><i class="fa-solid fa-envelope"></i>Contact Us</a
+          >
+
+          <span class="divider">|</span>
+          <div class="social-icons d-flex align-items-center">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= UNIVERSITY HEADER ================= -->
+    <div class="uni-header">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Left Logo -->
+          <div class="col-lg-1 col-2 text-center">
+            <div class="uni-logo">
+              <img src="https://www.rmpsu.ac.in/Content/img/RMPS.png" alt="" />
+            </div>
+          </div>
+
+          <!-- Title -->
+          <div class="col-lg-7 col-10">
+            <div class="uni-title">
+              Raja Mahendra Pratap Singh University, Aligarh
+
+              <span> राजा महेंद्र प्रताप सिंह विश्वविद्यालय, अलीगढ़ </span>
+
+              <div class="uni-subtitle">
+                Established by Govt. of Uttar Pradesh • NAAC Accredited
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Side -->
+          <div class="col-lg-4 mt-lg-0 mt-3">
+            <div class="header-right">
+              <!-- Rajaji -->
+              <div class="uni-logo">
+                <img
+                  src="https://www.rmpsu.ac.in/Content/img/rajaji.png"
+                  alt="" />
+              </div>
+
+              <!-- ESTD -->
+              <div class="circle-box">
+                <span>ESTD</span>
+                <strong>2021</strong>
+              </div>
+
+              <!-- Info -->
+              <div class="header-info-box">
+                <div class="info-item">
+                  <i class="fa-solid fa-user-graduate"></i>
+                  <small>Admission</small>
+                  <span>2026-27</span>
+                </div>
+
+                <div class="info-item">
+                  <i class="fa-solid fa-square-poll-vertical"></i>
+                  <small>Results</small>
+                  <span>Online</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+      <div class="container-fluid px-4">
+        <!-- LOGO -->
+        <a class="navbar-brand" href="index.html">
+          <i class="fa-solid fa-house"></i> HOME
+        </a>
+
+        <!-- TOGGLE -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- MENU -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <!-- ABOUT -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown">
+                ABOUT UNIVERSITY
+              </a>
+
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="history.html">History</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="mission.html"
+                    >Vision & Mission</a
+                  >
+                </li>
+                <li><a class="dropdown-item" href="#">Vice Chancellor</a></li>
+                <li><a class="dropdown-item" href="#">Administration</a></li>
+              </ul>
+            </li>
+
+            <!-- ACADEMICS -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown">
+                ACADEMICS
+              </a>
+
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Departments</a></li>
+                <li><a class="dropdown-item" href="#">Courses</a></li>
+                <li><a class="dropdown-item" href="#">Syllabus</a></li>
+                <li><a class="dropdown-item" href="#">Examination</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="facilities.html">FACILITIES</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="research.html">RESEARCH</a>
+            </li>
+
+            <!-- ADMISSION -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="adimission.html"
+                data-bs-toggle="dropdown">
+                ADMISSIONS
+              </a>
+
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="appy.html">Apply Online</a>
+                </li>
+                <li><a class="dropdown-item" href="#">Fee Structure</a></li>
+                <li><a class="dropdown-item" href="#">Prospectus</a></li>
+                <li><a class="dropdown-item" href="#">Scholarships</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="campus.html">CAMPUS</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="anti.html">ANTI RAGGING</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">CAREER</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="online.html">ONLINE</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <section class="content-page py-5">
+      <div class="container">
+        <!-- Heading -->
+        <div class="text-center mb-5">
+          <h2 class="section-heading">
+            Welcome to Raja Mahendra Pratap Singh University
+          </h2>
+          <div class="heading-line"></div>
+          <p class="section-subtitle">
+            A Center of Excellence in Higher Education, Research and Innovation
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Left Content -->
+          <div class="col-lg-8">
+            <div class="content-card">
+              <h3>About the University</h3>
+
+              <p>
+                Raja Mahendra Pratap Singh University, Aligarh, established in
+                2021, is committed to providing quality education and fostering
+                innovation, research, and academic excellence. The University
+                aims to create a dynamic learning environment that empowers
+                students to become responsible citizens and future leaders.
+              </p>
+
+              <p>
+                With modern infrastructure, highly qualified faculty, and
+                state-of-the-art facilities, the University strives to promote
+                holistic development and cultivate a culture of creativity and
+                lifelong learning.
+              </p>
+
+              <p>
+                The institution continuously works towards strengthening
+                academic programs, encouraging research activities, and ensuring
+                inclusive growth aligned with national educational objectives.
+              </p>
+
+              <a href="#" class="read-btn">Read More</a>
+            </div>
+          </div>
+
+          <!-- Right Side -->
+          <div class="col-lg-4">
+            <div class="info-card mb-4">
+              <h4>Vision</h4>
+              <p>
+                To emerge as a globally recognized institution dedicated to
+                academic excellence and innovation.
+              </p>
+            </div>
+
+            <div class="info-card mb-4">
+              <h4>Mission</h4>
+              <p>
+                To provide quality education, promote research, and contribute
+                to nation-building through knowledge and values.
+              </p>
+            </div>
+
+            <div class="info-card">
+              <h4>Core Values</h4>
+              <ul>
+                <li>Academic Excellence</li>
+                <li>Innovation & Research</li>
+                <li>Integrity & Ethics</li>
+                <li>Inclusiveness</li>
+                <li>Social Responsibility</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"></script>
+  </body>
+</html>
